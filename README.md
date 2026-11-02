@@ -1,133 +1,165 @@
-<h1 align="center">Zero Bandwidth | David Eierdam</h1>
+<div align="center">
 
-<h3 align="center">
-Applied AI • Local-First Systems • Security Tooling • Cognitive Architectures • R&D Engineering
-</h3>
+# DAVID EIERDAM
+### ZERO BANDWIDTH
 
-<p align="center">
-I build systems where the blueprint does not exist yet —_^ evidence-gated, privacy-first, and designed to survive contact with reality.
-</p>
+**Technology & R&D Executive · Principal Systems Architect · Applied AI Engineer**
 
-<p align="center">
-  <a href="https://solonerds.com"><img src="https://img.shields.io/badge/SoloNerds-Platform-blue?style=for-the-badge" /></a>
-  <a href="https://jarvisoracle.com"><img src="https://img.shields.io/badge/JARVIS_Oracle-Local_AI-green?style=for-the-badge" /></a>
-  <a href="https://github.com/Nimdy/fpsdet"><img src="https://img.shields.io/badge/fpsdet-Anti--Cheat_Evidence-red?style=for-the-badge" /></a>
-  <a href="https://github.com/Nimdy/code-resonance"><img src="https://img.shields.io/badge/Code_Resonance-Generative_Dev-purple?style=for-the-badge" /></a>
-  <a href="https://github.com/Nimdy/NjordScan"><img src="https://img.shields.io/badge/NjordScan-Security_Scanner-orange?style=for-the-badge" /></a>
-</p>
+*I engineer the systems that don't have a playbook yet.*
 
----
+**Sovereign AI · Evidence-driven security · Experimental interfaces · Resilient infrastructure**
 
-## About
+[![SoloNerds](https://img.shields.io/badge/SoloNerds-Engineering-0B1220?style=flat-square)](https://solonerds.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/de0001/)
+[![GitHub](https://img.shields.io/badge/GitHub-Nimdy-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nimdy)
+[![X](https://img.shields.io/badge/X-ZeroBandwidth-111111?style=flat-square&logo=x&logoColor=white)](https://twitter.com/zerobandwidth)
 
-Applied AI and systems engineer focused on practical, resilient, privacy-conscious platforms.
-
-I work at the intersection of:
-
-- Local-first cognitive architectures and long-term memory systems
-- Evidence-gated AI (maturity gates, shadow systems, honest labeling)
-- Security tooling and server-side evidence systems
-- AI-assisted software recovery and code triage
-- Generative developer tools and audiovisual systems
-- Distributed systems, secure infrastructure, and operational tooling
-
-Background spans defense/cyber operations, cloud/SaaS, and experimental AI. Default approach:
-
-> Understand the system.  
-> Find the failure point.  
-> Build the thing that should have existed already.  
-> Gate capability on evidence.
+</div>
 
 ---
 
-## Current Work
+## Engineering beyond the obvious
 
-### [JARVIS Oracle Edition](https://github.com/Nimdy/jarvis-oracle-edition) • [jarvisoracle.com](https://jarvisoracle.com)
+I've spent more than two decades building and leading engineering efforts across **applied AI, cybersecurity, defense and space operations, cloud platforms, and distributed systems**. My work spans executive technical leadership and hands-on research, architecture, and delivery.
 
-Fully local personal cognitive architecture. Raspberry Pi 5 (senses/Hailo) + desktop GPU brain. Persistent memory, perception, self-reflection, governed self-improvement, epistemic stack, and maturity gates. Not a cloud LLM wrapper — a long-running, evidence-gated companion system.
+Today I focus on a harder class of problem: systems that need to **reason about their own limitations, reveal their internal behavior, preserve evidence, and keep humans in control**.
 
-### [fpsdet](https://github.com/Nimdy/fpsdet)
+I use AI extensively in engineering—not as a substitute for architecture, but as an amplifier for rigorous system design, experimentation, review, and delivery.
 
-Server-side anti-cheat *evidence* for FPS games. Deterministic checks on what the dedicated server accepted vs. what a client could know. Active challenges, reproducible benchmarks (TF2/CS2), pure Python, offline-capable. Never auto-bans. A person reviews.
+> **Understand the system. Expose the failure. Engineer the missing capability. Prove it works.**
 
-### [Code Resonance](https://github.com/Nimdy/code-resonance)
+## Selected work
 
-Turns real software development into a live audiovisual performance. Local-first VS Code extension + receiver. Generative worlds and composed scores driven by actual editor activity and AI agents. Nothing leaves the machine.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### [NjordScan](https://github.com/Nimdy/NjordScan)
+### 🧠 [JARVIS Oracle Edition](https://github.com/Nimdy/jarvis-oracle-edition)
+**Sovereign cognitive systems**
 
-Security scanner for Next.js, React, and Vite. Plain-English findings + fixes, attack-path correlation, data-leak tracing, AI path proposals verified by deterministic engine, MCP server, local GUI. Educational and precise.
+A long-running, fully local cognitive architecture connecting Raspberry Pi sensing with desktop GPU inference. Memory continuity, perception, epistemic controls, and governed self-improvement—built to distinguish demonstrated capabilities from systems still in shadow or maturation.
 
-### [SoloNerds](https://solonerds.com)
+[Source](https://github.com/Nimdy/jarvis-oracle-edition) · [Project site](https://jarvisoracle.com)
 
-Managed engineering triage and code recovery for AI-built applications. Restores ownership, stability, and confidence after vibe-coding chaos.
+</td>
+<td width="50%" valign="top">
 
-### [Dedicated Valheim Server Script](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
+### 🌌 [Code Resonance](https://github.com/Nimdy/code-resonance)
+**Software engineering as a living audiovisual world**
 
-Mature Bash menu system (Njord Menu) for Valheim dedicated servers. 700+ stars. Multi-world, mods, backup/restore, still maintained.
+Turns real development events into generative environments and original evolving musical scores. Each project becomes its own expressive system, shaped by code activity, agents, failures, recovery, and milestones—with a local-first pipeline.
+
+[Source](https://github.com/Nimdy/code-resonance) · [Interactive demo](https://nimdy.github.io/code-resonance/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎯 [fpsdet](https://github.com/Nimdy/fpsdet)
+**Server-side anti-cheat evidence**
+
+Analyzes what dedicated game servers accepted against the game's rules and the information available to clients. Deterministic, auditable case files; no client spyware and **no automatic bans**.
+
+[Explore the evidence model](https://github.com/Nimdy/fpsdet)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [NjordScan](https://github.com/Nimdy/NjordScan)
+**Developer-focused application security**
+
+Security analysis for Next.js, React, and Vite, with actionable explanations, attack-path context, and deterministic verification. Findings are explained without treating AI-generated hypotheses as proven vulnerabilities.
+
+[Explore the scanner](https://github.com/Nimdy/NjordScan)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ [SoloNerds](https://solonerds.com)
+**Engineering recovery and systems ownership**
+
+Architecture, technical triage, security-minded remediation, and recovery for applications whose complexity has outgrown their original build process—particularly AI-assisted software.
+
+[Engineering practice](https://solonerds.com)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚢 [Dedicated Valheim Server Script](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
+**Operational automation**
+
+A long-lived Bash management toolkit for dedicated Valheim servers: world management, backup and restoration, mods, and day-to-day administration.
+
+[Explore the project](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
+
+</td>
+</tr>
+</table>
+
+## Research directions
+
+| Frontier | Engineering question |
+| :-- | :-- |
+| **Sovereign cognition** | Can personal AI maintain memory and continuity without surrendering privacy or operator control? |
+| **Evidence-gated autonomy** | How do we prevent systems from claiming authority before performance has been demonstrated? |
+| **Glass-box engineering** | Can source code, infrastructure, and runtime behavior become visible, explainable, and inspectable together? |
+| **Digital forensics** | How do we preserve chain of custody and make technical findings independently verifiable? |
+| **Generative developer environments** | What happens when code, agents, failures, and engineering progress become an immersive, living medium? |
+| **AI-assisted system recovery** | How do we restore security, maintainability, and human ownership to rapidly generated software? |
+
+<details>
+<summary><b>My engineering method →</b></summary>
+
+<br>
+
+```text
+OBSERVE       → Establish what actually happens
+MODEL         → Map boundaries, dependencies, and failure modes
+INSTRUMENT    → Make behavior and evidence inspectable
+ENGINEER      → Implement the smallest coherent capability
+VALIDATE      → Reproduce, test, and challenge the result
+GATE          → Distinguish experimental, shadow, and proven behavior
+OPERATE       → Make the system recoverable, secure, and understandable
+```
+
+**A demonstration is not validation. A metric without context is not evidence. An AI prediction is not an observed fact.**
+
+</details>
+
+## Technical domains
+
+**AI & cognition** · Local LLMs · Agents · Memory architectures · Multimodal perception · Edge AI · Governed autonomy
+
+**Software engineering** · Python · TypeScript · JavaScript · SQL · Bash · Next.js · React · Node.js · Developer tooling
+
+**Systems & infrastructure** · Linux · Docker · GPU computing · Raspberry Pi · AWS · Distributed systems · Observability
+
+**Security & verification** · Threat modeling · Application security · Forensic provenance · Deterministic analysis · Reproducibility
+
+**Creative computation** · Generative graphics · Real-time visualization · Interactive environments · Procedural audio
+
+## Non-negotiable engineering principles
+
+- **Evidence before authority.** Experimental capabilities remain clearly labeled.
+- **Privacy is architectural.** Keep processing and data local when feasible.
+- **Humans retain the controls.** No hidden promotion from suggestion to action.
+- **Visibility is a feature.** Assumptions, provenance, and failure modes must be inspectable.
+- **Security is systemic.** It cannot be bolted on after complexity accumulates.
+- **Operational reality wins.** A beautiful demo is only the beginning.
 
 ---
 
-## Focus Areas
+<div align="center">
 
-- Local-first / sovereign AI systems with epistemic integrity
-- Evidence-gated capability and honest maturity signaling
-- Security scanners and server-side forensic tooling
-- Generative systems that make development visible and musical
-- AI code recovery and ownership restoration
-- Operational tooling that people actually run in production
+### BUILD WHAT SHOULD EXIST.
 
----
+*Research deeply. Engineer deliberately. Validate relentlessly.*
 
-## Technical Stack
+[GitHub](https://github.com/Nimdy) · [LinkedIn](https://www.linkedin.com/in/de0001/) · [SoloNerds](https://solonerds.com) · [YouTube](https://www.youtube.com/realzerobandwidth)
 
-**Languages** · Python · TypeScript / JavaScript · Bash · SQL  
-**AI / Cognitive** · Local LLMs (Ollama) · Memory architectures · Perception pipelines · Epistemic stacks · Maturity gates  
-**Security** · SAST/DAST · Attack-path correlation · Server-side evidence · Provenance  
-**Frontend / DevTools** · Next.js · React · VS Code extensions · WebGL / generative visuals  
-**Infrastructure** · Linux · Docker · Edge (Pi 5 + Hailo) · GPU inference  
-**Systems** · Event-driven · Local-first · Zero-knowledge where it matters · Operational automation
+<sub>Zero Bandwidth · David Eierdam</sub>
 
----
-
-## Engineering Principles
-
-- Evidence over demos. Weak metrics stay weak.
-- Capability is earned, not declared.
-- Local-first and private by default.
-- Honest maturity labeling and shadow systems.
-- Systems that remain understandable under pressure.
-- Recoverable, observable, and secure by construction.
-- Build for real operators, not just benchmarks.
-
-Good engineering survives contact with reality.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Nimdy" alt="Profile views" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nimdy&theme=gotham&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
-## Connect
-
-<p align="center">
-  <a href="https://github.com/Nimdy">GitHub</a> ·
-  <a href="https://linkedin.com/in/de0001">LinkedIn</a> ·
-  <a href="https://twitter.com/zerobandwidth">X</a> ·
-  <a href="https://www.youtube.com/realzerobandwidth">YouTube</a>
-</p>
-
----
-
-<p align="center">
-  <strong>Zero Bandwidth</strong><br>
-  Research. Build. Gate on evidence. Iterate.
-</p>
+</div>
