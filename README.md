@@ -1,160 +1,106 @@
 <h1 align="center">Zero Bandwidth | David Eierdam</h1>
 
 <h3 align="center">
-Applied AI • Distributed Systems • Secure Cloud Architecture • R&D Engineering
+Applied AI • Local-First Systems • Security Tooling • Cognitive Architectures • R&D Engineering
 </h3>
 
 <p align="center">
-I build systems where the blueprint does not exist yet.
+I build systems where the blueprint does not exist yet — evidence-gated, privacy-first, and designed to survive contact with reality.
 </p>
 
 <p align="center">
-  <a href="https://solonerds.com">SoloNerds</a> •
-  <a href="https://jarvisoracle.com">Jarvis Oracle</a> •
-  <a href="https://hackme.ai">HackMe.ai</a> •
+  <a href="https://solonerds.com"><img src="https://img.shields.io/badge/SoloNerds-Platform-blue?style=for-the-badge" /></a>
+  <a href="https://jarvisoracle.com"><img src="https://img.shields.io/badge/JARVIS_Oracle-Local_AI-green?style=for-the-badge" /></a>
+  <a href="https://github.com/Nimdy/fpsdet"><img src="https://img.shields.io/badge/fpsdet-Anti--Cheat_Evidence-red?style=for-the-badge" /></a>
+  <a href="https://github.com/Nimdy/code-resonance"><img src="https://img.shields.io/badge/Code_Resonance-Generative_Dev-purple?style=for-the-badge" /></a>
+  <a href="https://github.com/Nimdy/NjordScan"><img src="https://img.shields.io/badge/NjordScan-Security_Scanner-orange?style=for-the-badge" /></a>
 </p>
 
 ---
 
 ## About
 
-I am an applied AI and distributed systems engineer focused on building practical, resilient, and privacy-conscious software platforms.
+Applied AI and systems engineer focused on practical, resilient, privacy-conscious platforms.
 
-My work sits at the intersection of:
+I work at the intersection of:
 
-- Applied AI systems
-- Retrieval-augmented generation
-- Long-term memory architectures
-- Secure cloud-native infrastructure
-- Distributed event-driven systems
-- AI-assisted software recovery
-- Research-driven product development
+- Local-first cognitive architectures and long-term memory systems
+- Evidence-gated AI (maturity gates, shadow systems, honest labeling)
+- Security tooling and server-side evidence systems
+- AI-assisted software recovery and code triage
+- Generative developer tools and audiovisual systems
+- Distributed systems, secure infrastructure, and operational tooling
 
-I have worked across defense, cyber, cloud, SaaS, and experimental AI environments where the requirements are usually unclear, the systems are complex, and the cost of poor engineering is high.
-
-My default approach is simple:
+Background spans defense/cyber operations, cloud/SaaS, and experimental AI. Default approach:
 
 > Understand the system.  
 > Find the failure point.  
-> Build the thing that should have existed already.
+> Build the thing that should have existed already.  
+> Gate capability on evidence.
 
 ---
 
 ## Current Work
 
+### [JARVIS Oracle Edition](https://github.com/Nimdy/jarvis-oracle-edition) • [jarvisoracle.com](https://jarvisoracle.com)
+
+Fully local personal cognitive architecture. Raspberry Pi 5 (senses/Hailo) + desktop GPU brain. Persistent memory, perception, self-reflection, governed self-improvement, epistemic stack, and maturity gates. Not a cloud LLM wrapper — a long-running, evidence-gated companion system.
+
+### [fpsdet](https://github.com/Nimdy/fpsdet)
+
+Server-side anti-cheat *evidence* for FPS games. Deterministic checks on what the dedicated server accepted vs. what a client could know. Active challenges, reproducible benchmarks (TF2/CS2), pure Python, offline-capable. Never auto-bans. A person reviews.
+
+### [Code Resonance](https://github.com/Nimdy/code-resonance)
+
+Turns real software development into a live audiovisual performance. Local-first VS Code extension + receiver. Generative worlds and composed scores driven by actual editor activity and AI agents. Nothing leaves the machine.
+
+### [NjordScan](https://github.com/Nimdy/NjordScan)
+
+Security scanner for Next.js, React, and Vite. Plain-English findings + fixes, attack-path correlation, data-leak tracing, AI path proposals verified by deterministic engine, MCP server, local GUI. Educational and precise.
+
 ### [SoloNerds](https://solonerds.com)
 
-A managed engineering triage and code recovery platform for AI-built and AI-modified applications.
+Managed engineering triage and code recovery for AI-built applications. Restores ownership, stability, and confidence after vibe-coding chaos.
 
-SoloNerds helps founders, solo builders, and small teams recover broken software systems caused by rushed builds, AI-generated code drift, fragile integrations, failed deployments, broken auth flows, Stripe issues, database mistakes, and production instability.
+### [Dedicated Valheim Server Script](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
 
-The goal is not just to fix code.  
-The goal is to restore ownership, stability, and confidence.
-
----
-
-### [Jarvis Oracle](https://jarvisoracle.com)
-
-A fully local personal cognitive architecture project focused on memory, perception, private reasoning, and long-running context.
-
-Jarvis Oracle explores what a local-first AI system can become when it is designed around persistence, privacy, self-observation, and bounded autonomy instead of stateless chat interactions.
-
-Core areas of interest:
-
-- Local inference
-- Long-term memory systems
-- Belief tracking
-- Sensor-aware context
-- Self-state reporting
-- Epistemic safety
-- Human-aligned personal AI infrastructure
+Mature Bash menu system (Njord Menu) for Valheim dedicated servers. 700+ stars. Multi-world, mods, backup/restore, still maintained.
 
 ---
 
-### [HackMe.ai](https://hackme.ai)
+## Focus Areas
 
-A hands-on AI and machine learning experimentation platform.
-
-HackMe.ai is designed around real training loops, model behavior, experimentation, and applied learning rather than shallow demos or toy sandboxes.
-
-Focus areas include:
-
-- Model experimentation
-- Training workflows
-- AI/ML education
-- Browser-based labs
-- Practical AI engineering
-
----
-
-
-### [Starlink Report](https://starlinkreport.com)
-
-A Starlink satellite operational dashboard built for experimentation, visualization, and fun.
-
----
-
-## Current Focus
-
-I am currently focused on:
-
-- AI application recovery infrastructure
-- Local-first cognitive architectures
-- Long-term memory and retrieval systems
-- Server-action-first Next.js systems
-- Event-driven SaaS infrastructure
-- Applied ML data pipelines
-- Secure credential and access workflows
-- AI-assisted development failure modes
+- Local-first / sovereign AI systems with epistemic integrity
+- Evidence-gated capability and honest maturity signaling
+- Security scanners and server-side forensic tooling
+- Generative systems that make development visible and musical
+- AI code recovery and ownership restoration
+- Operational tooling that people actually run in production
 
 ---
 
 ## Technical Stack
 
-### Languages
-
-TypeScript • JavaScript • Python • Bash • PHP • SQL
-
-### Frontend
-
-React • Next.js • Vue • Tailwind CSS • shadcn/ui • HTML • CSS • Sass
-
-### Backend
-
-Node.js • Server Actions • REST APIs • Webhooks • Background Workers • Event Queues
-
-### Data
-
-PostgreSQL • MongoDB • Prisma • Redis • Vector Databases
-
-### AI / ML
-
-RAG Systems • Embeddings • Local LLMs • ML Pipelines • ONNX • PyTorch • Model Evaluation
-
-### Cloud & Infrastructure
-
-AWS • Lambda • Cognito • S3 • DigitalOcean • Azure • Google Cloud • Docker • Linux • WSL2
-
-### Systems
-
-Distributed Systems • Event-Driven Architecture • Secure Access Flows • Production Debugging • Infrastructure Automation
+**Languages** · Python · TypeScript / JavaScript · Bash · SQL  
+**AI / Cognitive** · Local LLMs (Ollama) · Memory architectures · Perception pipelines · Epistemic stacks · Maturity gates  
+**Security** · SAST/DAST · Attack-path correlation · Server-side evidence · Provenance  
+**Frontend / DevTools** · Next.js · React · VS Code extensions · WebGL / generative visuals  
+**Infrastructure** · Linux · Docker · Edge (Pi 5 + Hailo) · GPU inference  
+**Systems** · Event-driven · Local-first · Zero-knowledge where it matters · Operational automation
 
 ---
 
 ## Engineering Principles
 
-I care about systems that are:
+- Evidence over demos. Weak metrics stay weak.
+- Capability is earned, not declared.
+- Local-first and private by default.
+- Honest maturity labeling and shadow systems.
+- Systems that remain understandable under pressure.
+- Recoverable, observable, and secure by construction.
+- Build for real operators, not just benchmarks.
 
-- Understandable under pressure
-- Secure by default
-- Observable when they fail
-- Recoverable when they break
-- Simple where possible
-- Explicit where complexity is unavoidable
-- Built for real-world use, not just demos
-
-Good engineering is not about making something look impressive.  
-It is about making the system survive contact with reality.
+Good engineering survives contact with reality.
 
 ---
 
@@ -173,19 +119,15 @@ It is about making the system survive contact with reality.
 ## Connect
 
 <p align="center">
-  <a href="https://github.com/Nimdy">GitHub</a> •
-  <a href="https://linkedin.com/in/de0001">LinkedIn</a> •
-  <a href="https://twitter.com/zerobandwidth">X</a> •
-  <a href="https://www.youtube.com/realzerobandwidth">YouTube</a> •
-  <a href="https://www.instagram.com/mrzerobandwidth">Instagram</a>
+  <a href="https://github.com/Nimdy">GitHub</a> ·
+  <a href="https://linkedin.com/in/de0001">LinkedIn</a> ·
+  <a href="https://twitter.com/zerobandwidth">X</a> ·
+  <a href="https://www.youtube.com/realzerobandwidth">YouTube</a>
 </p>
 
 ---
 
 <p align="center">
-  <strong>Zero Bandwidth</strong>
-</p>
-
-<p align="center">
-  Research. Build. Recover. Iterate.
+  <strong>Zero Bandwidth</strong><br>
+  Research. Build. Gate on evidence. Iterate.
 </p>
