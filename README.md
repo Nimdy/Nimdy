@@ -5,7 +5,7 @@ Applied AI • Local-First Systems • Security Tooling • Cognitive Architectu
 </h3>
 
 <p align="center">
-I build systems where the blueprint does not exist yet — evidence-gated, privacy-first, and designed to survive contact with reality.
+I build systems where the blueprint does not exist yet —_^ evidence-gated, privacy-first, and designed to survive contact with reality.
 </p>
 
 <p align="center">
