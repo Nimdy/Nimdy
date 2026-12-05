@@ -1,53 +1,91 @@
 <div align="center">
 
 # DAVID EIERDAM
-### ZERO BANDWIDTH
 
-**Technology & R&D Executive · Principal Systems Architect · Applied AI Engineer**
+### Z E R O  / /  B A N D W I D T H
 
-*I engineer the systems that don't have a playbook yet.*
+**R&D Engineer · Advanced Systems Architect · Technological Futurist · Computational Artist**
 
-**Sovereign AI · Evidence-driven security · Experimental interfaces · Resilient infrastructure**
+Applied AI · Cybersecurity · Space Systems · Experimental Engineering
+
+> **Technology is my art. AI is my power tool. The future is my canvas.**
+
+I engineer systems that don't have a playbook yet.
 
 [![SoloNerds](https://img.shields.io/badge/SoloNerds-Engineering-0B1220?style=flat-square)](https://solonerds.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/de0001/)
-[![GitHub](https://img.shields.io/badge/GitHub-Nimdy-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Nimdy)
 [![X](https://img.shields.io/badge/X-ZeroBandwidth-111111?style=flat-square&logo=x&logoColor=white)](https://twitter.com/zerobandwidth)
+[![YouTube](https://img.shields.io/badge/YouTube-ZeroBandwidth-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/realzerobandwidth)
+
+![Experience](https://img.shields.io/badge/EXPERIENCE-24%2B_YEARS-0B1220?style=flat-square&labelColor=0B1220&color=0891B2)
+![Focus](https://img.shields.io/badge/FOCUS-FRONTIER_R%26D-0B1220?style=flat-square&labelColor=0B1220&color=0891B2)
+![Veteran](https://img.shields.io/badge/U.S._NAVY-VETERAN-0B1220?style=flat-square&labelColor=0B1220&color=0891B2)
 
 </div>
 
 ---
 
-## Engineering beyond the obvious
+## 01 / Engineering what doesn't exist yet
 
-I've spent more than two decades building and leading engineering efforts across **applied AI, cybersecurity, defense and space operations, cloud platforms, and distributed systems**. My work spans executive technical leadership and hands-on research, architecture, and delivery.
+I'm an independent technologist, veteran, founder of **SoloNerds LLC**, and former CTO and Technical Director with more than two decades of experience across applied AI, cyber operations, space operations, cloud platforms, and mission-focused engineering.
 
-Today I focus on a harder class of problem: systems that need to **reason about their own limitations, reveal their internal behavior, preserve evidence, and keep humans in control**.
+My career has been shaped by developing first-of-their-kind capabilities, solving unconventional technical problems, and turning early concepts into operational systems. I've led engineering and R&D efforts in both national-security and commercial environments, and my military leadership repeatedly recognized me as a technical and cyber visionary.
 
-I use AI extensively in engineering—not as a substitute for architecture, but as an amplifier for rigorous system design, experimentation, review, and delivery.
+I approach engineering from the **end state**. I envision what could exist, explore competing pathways, discard those that cannot work, and engineer toward the vision. AI expands my ability to investigate, experiment, and build across disciplines; it doesn't replace architectural judgment or experimental evidence.
 
-> **Understand the system. Expose the failure. Engineer the missing capability. Prove it works.**
+I'm drawn to the frontier: questions without established answers, technologies without mature playbooks, and ideas that demand an entirely new approach.
 
-## Selected work
+**I don't just want to experience the future. I want to participate in creating it.**
+
+---
+
+## 02 / Flagship research
+
+<table>
+<tr>
+<td>
+
+![Flagship](https://img.shields.io/badge/FLAGSHIP-ZERO_BANDWIDTH_STUDIO-0891B2?style=flat-square&labelColor=0B1220)
+![Status](https://img.shields.io/badge/STATUS-INDEPENDENT_R%26D-334155?style=flat-square&labelColor=0B1220)
+
+### ZeroBandwidth Studio
+
+**An independent research platform for local AI, computational creativity, and experimental engineering.**
+
+Studio brings together sovereign AI filmmaking, persistent creative worlds, director-level reasoning, reusable visual assets, and a research workshop for exploring mathematical ideas and experimental algorithms.
+
+Its architecture explores a central question: can a local AI system help transform human imagination into a coherent creative work while preserving privacy, continuity, evidence, and human authority?
+
+From story and visual development to motion generation and final assembly, the objective is to make creative production possible without relying on hosted AI services.
+
+**Research areas:** Local LLM orchestration · Long-form film generation · Character and world continuity · Evidence-gated reasoning · GPU computing · Experimental mathematics and compression
+
+*Independent development. Public release pending.*
+
+</td>
+</tr>
+</table>
+
+## 03 / Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [JARVIS Oracle Edition](https://github.com/Nimdy/jarvis-oracle-edition)
-**Sovereign cognitive systems**
+### [JARVIS Oracle Edition](https://github.com/Nimdy/jarvis-oracle-edition)
+**Sovereign cognitive architecture**
 
-A long-running, fully local cognitive architecture connecting Raspberry Pi sensing with desktop GPU inference. Memory continuity, perception, epistemic controls, and governed self-improvement—built to distinguish demonstrated capabilities from systems still in shadow or maturation.
+A fully local research system connecting edge sensing with GPU inference. Explores memory continuity, multimodal perception, epistemic integrity, and governed self-improvement without confusing experimental capabilities with proven behavior.
 
 [Source](https://github.com/Nimdy/jarvis-oracle-edition) · [Project site](https://jarvisoracle.com)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌌 [Code Resonance](https://github.com/Nimdy/code-resonance)
-**Software engineering as a living audiovisual world**
+### [Code Resonance](https://github.com/Nimdy/code-resonance)
+**Computational art meets software engineering**
 
-Turns real development events into generative environments and original evolving musical scores. Each project becomes its own expressive system, shaped by code activity, agents, failures, recovery, and milestones—with a local-first pipeline.
+Transforms real development activity into generative audiovisual worlds and evolving musical scores. Code, agents, failures, recovery, and milestones become the raw material for a living creative environment.
 
 [Source](https://github.com/Nimdy/code-resonance) · [Interactive demo](https://nimdy.github.io/code-resonance/)
 
@@ -56,110 +94,137 @@ Turns real development events into generative environments and original evolving
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 [fpsdet](https://github.com/Nimdy/fpsdet)
-**Server-side anti-cheat evidence**
+### [ZeroBandwidth Verifiable Governance](https://github.com/Nimdy/Verifiable-Governance)
+**Cryptographically verifiable public systems**
 
-Analyzes what dedicated game servers accepted against the game's rules and the information available to clients. Deterministic, auditable case files; no client spyware and **no automatic bans**.
+Open-source research into independently verifiable elections, transparent fiscal records, and accountable governance. Designed around inspectable evidence and explicit trust boundaries rather than claims of absolute trust.
 
-[Explore the evidence model](https://github.com/Nimdy/fpsdet)
+[Governance](https://github.com/Nimdy/Verifiable-Governance) · [Voting](https://github.com/Nimdy/Verifiable-Voting-Platform) · [Fiscal ledger](https://github.com/Nimdy/Verifiable-Fiscal-Ledger)
 
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [NjordScan](https://github.com/Nimdy/NjordScan)
-**Developer-focused application security**
+### [fpsdet](https://github.com/Nimdy/fpsdet)
+**Evidence-driven multiplayer integrity**
 
-Security analysis for Next.js, React, and Vite, with actionable explanations, attack-path context, and deterministic verification. Findings are explained without treating AI-generated hypotheses as proven vulnerabilities.
+Server-side anti-cheat research examining accepted game events against rules and client-visible information. Deterministic, auditable case files without client spyware or automatic bans.
 
-[Explore the scanner](https://github.com/Nimdy/NjordScan)
+[Explore the evidence model](https://github.com/Nimdy/fpsdet)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ [SoloNerds](https://solonerds.com)
-**Engineering recovery and systems ownership**
+### [NjordScan](https://github.com/Nimdy/NjordScan)
+**Developer-focused security analysis**
 
-Architecture, technical triage, security-minded remediation, and recovery for applications whose complexity has outgrown their original build process—particularly AI-assisted software.
+Application security research for Next.js, React, and Vite. Combines actionable explanations, attack-path context, and deterministic verification while distinguishing AI-generated hypotheses from established findings.
+
+[Explore the scanner](https://github.com/Nimdy/NjordScan)
+
+</td>
+<td width="50%" valign="top">
+
+### [HackMe.AI](https://hackme.ai)
+**Interactive AI research and education**
+
+A browser-based laboratory for training neural networks, exploring machine learning concepts, and interacting with AI workflows through hands-on experimentation.
+
+[Explore the lab](https://hackme.ai)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [SoloNerds](https://solonerds.com)
+**Advanced engineering and system recovery**
+
+Independent engineering practice focused on architecture, technical triage, security-minded remediation, and production recovery for complex and AI-assisted software.
 
 [Engineering practice](https://solonerds.com)
 
 </td>
 <td width="50%" valign="top">
 
-### 🚢 [Dedicated Valheim Server Script](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
-**Operational automation**
+### [Dedicated Valheim Server Script](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
+**Practical infrastructure automation**
 
-A long-lived Bash management toolkit for dedicated Valheim servers: world management, backup and restoration, mods, and day-to-day administration.
+A long-running Bash toolkit for dedicated game-server operations: world management, backups, restoration, mods, and day-to-day administration.
 
-[Explore the project](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
+[Source](https://github.com/Nimdy/Dedicated_Valheim_Server_Script)
 
 </td>
 </tr>
 </table>
 
-## Research directions
+---
 
-| Frontier | Engineering question |
-| :-- | :-- |
-| **Sovereign cognition** | Can personal AI maintain memory and continuity without surrendering privacy or operator control? |
-| **Evidence-gated autonomy** | How do we prevent systems from claiming authority before performance has been demonstrated? |
-| **Glass-box engineering** | Can source code, infrastructure, and runtime behavior become visible, explainable, and inspectable together? |
-| **Digital forensics** | How do we preserve chain of custody and make technical findings independently verifiable? |
-| **Generative developer environments** | What happens when code, agents, failures, and engineering progress become an immersive, living medium? |
-| **AI-assisted system recovery** | How do we restore security, maintainability, and human ownership to rapidly generated software? |
+## 04 / The questions I'm exploring
 
-<details>
-<summary><b>My engineering method →</b></summary>
+| Research frontier | Engineering question |
+| :--- | :--- |
+| **Sovereign cognition** | Can personal AI maintain meaningful memory, continuity, and perception without surrendering privacy or operator control? |
+| **Evidence-gated autonomy** | How can we constrain an agent's authority to capabilities that have actually been demonstrated and authorized? |
+| **Glass-box engineering** | Can source code, infrastructure, reasoning, and runtime behavior become inspectable together? |
+| **Mathematics & information systems** | Can mathematical structures reveal useful approaches to compression, cryptography, or computational efficiency? |
+| **Verifiable systems & forensics** | How can independently reproducible evidence make digital records, technical findings, and public systems more accountable? |
+| **Computational art** | What happens when software, AI, music, visual worlds, and human imagination become a single creative medium? |
+| **AI-assisted system recovery** | How can rapidly generated software become secure, reliable, maintainable, and recoverable? |
 
-<br>
+These are research directions, not claims of solved problems.
+
+## 05 / How I engineer
 
 ```text
-OBSERVE       → Establish what actually happens
-MODEL         → Map boundaries, dependencies, and failure modes
-INSTRUMENT    → Make behavior and evidence inspectable
-ENGINEER      → Implement the smallest coherent capability
-VALIDATE      → Reproduce, test, and challenge the result
-GATE          → Distinguish experimental, shadow, and proven behavior
-OPERATE       → Make the system recoverable, secure, and understandable
+VISION       → Define the end state before choosing the implementation.
+EXPLORE      → Identify competing pathways, constraints, and unknowns.
+HYPOTHESIZE  → State what should happen and what would prove it wrong.
+ARCHITECT    → Establish boundaries, interfaces, security, and extensibility.
+INSTRUMENT   → Make behavior, decisions, and failure modes observable.
+ENGINEER     → Implement, integrate, and iterate with purpose.
+VALIDATE     → Test on real systems, reproduce results, challenge assumptions.
+GATE         → Separate hypotheses, prototypes, and demonstrated capabilities.
+OPERATE      → Make the system secure, recoverable, and understandable.
 ```
 
-**A demonstration is not validation. A metric without context is not evidence. An AI prediction is not an observed fact.**
+I treat AI as a powerful instrument for research and engineering. Human intent defines the objective; evidence determines whether the result works.
 
-</details>
+## 06 / Technical domains
 
-## Technical domains
+| Domain | Technologies and disciplines |
+| :--- | :--- |
+| **AI & cognition** | Local LLMs · Agents · Memory architectures · Multimodal perception · Edge AI · Governed autonomy |
+| **Software & architecture** | Python · TypeScript · JavaScript · Bash · SQL · Next.js · React · Node.js · Distributed systems |
+| **Infrastructure & compute** | Linux · Docker · AWS · NVIDIA GPUs · Raspberry Pi · GPU inference · Observability |
+| **Cybersecurity & verification** | Threat modeling · Defensive engineering · Forensic provenance · Deterministic analysis · Reproducibility |
+| **Creative computation** | Generative media · Real-time visualization · Procedural audio · Interactive systems · AI filmmaking |
 
-**AI & cognition** · Local LLMs · Agents · Memory architectures · Multimodal perception · Edge AI · Governed autonomy
+## 07 / Engineering principles
 
-**Software engineering** · Python · TypeScript · JavaScript · SQL · Bash · Next.js · React · Node.js · Developer tooling
-
-**Systems & infrastructure** · Linux · Docker · GPU computing · Raspberry Pi · AWS · Distributed systems · Observability
-
-**Security & verification** · Threat modeling · Application security · Forensic provenance · Deterministic analysis · Reproducibility
-
-**Creative computation** · Generative graphics · Real-time visualization · Interactive environments · Procedural audio
-
-## Non-negotiable engineering principles
-
-- **Evidence before authority.** Experimental capabilities remain clearly labeled.
-- **Privacy is architectural.** Keep processing and data local when feasible.
-- **Humans retain the controls.** No hidden promotion from suggestion to action.
-- **Visibility is a feature.** Assumptions, provenance, and failure modes must be inspectable.
-- **Security is systemic.** It cannot be bolted on after complexity accumulates.
-- **Operational reality wins.** A beautiful demo is only the beginning.
+- **Evidence before authority.** A prediction, demonstration, and independently validated result are different things.
+- **Privacy by architecture.** Keep processing and data local when feasible; make boundaries explicit.
+- **Human intent remains sovereign.** Suggestions do not grant authority to act. AI amplifies the creator rather than replacing the creator's judgment.
+- **Security from the foundation.** Design for resilience, recovery, and evolving threats before complexity makes them expensive to address.
+- **Visibility is a feature.** Assumptions, provenance, system behavior, and failure modes should be inspectable.
+- **Originality with rigor.** Explore independently, then challenge the idea against existing work and reproducible evidence.
+- **Build responsibly.** Acknowledge dual-use risks, avoid deliberately harmful applications, and preserve human accountability.
 
 ---
 
 <div align="center">
 
-### BUILD WHAT SHOULD EXIST.
+### THE FRONTIER IS THE POINT.
 
-*Research deeply. Engineer deliberately. Validate relentlessly.*
+I'm interested in collaborating with researchers, engineers, artists, and inventors who are exploring what technology could become — not merely what it can do today.
+
+**Build what should exist. Question what already does. Prove what actually works.**
+
+Creating technology that doesn't exist yet is my version of time travel. ^_-
 
 [GitHub](https://github.com/Nimdy) · [LinkedIn](https://www.linkedin.com/in/de0001/) · [SoloNerds](https://solonerds.com) · [YouTube](https://www.youtube.com/realzerobandwidth)
 
-<sub>Zero Bandwidth · David Eierdam</sub>
+<sub>ZERO BANDWIDTH / DAVID EIERDAM · INDEPENDENT R&D · TECHNOLOGY AS ART</sub>
 
 </div>
